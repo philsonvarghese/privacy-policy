@@ -3,28 +3,138 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NeoScapes Privacy Policy</title>
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:680px;margin:0 auto;padding:32px 20px;color:#10201e;background:#fff}h1{line-height:1.2}h2{margin-top:32px;font-size:20px}</style>
+<meta name="theme-color" content="#101c19">
+<meta name="description" content="The NeoScapes privacy policy. Beautiful live wallpapers, local settings, and no personal data collection.">
+<title>Privacy Policy · NeoScapes</title>
+<style>
+:root{color-scheme:dark;--bg:#101c19;--panel:#16241f;--ink:#f0eee5;--muted:#b3bdb3;--accent:#c7d6a9;--line:#35443a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:28px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:#c7d6a9;color:#101c19}
+a{color:inherit;text-underline-offset:5px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:6px;border-radius:2px}
+.skip{position:absolute;left:20px;top:-100px;z-index:2;background:var(--ink);color:var(--bg);padding:12px 20px}
+.skip:focus{top:12px}
+.wrap{width:min(1120px,calc(100% - 96px));margin:auto}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:30px 0;border-bottom:1px solid var(--line);gap:20px}
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-size:21px;font-weight:600;letter-spacing:-.8px}
+.brand svg{width:35px;height:35px;color:var(--accent)}
+.toplink{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.04em;text-decoration:none;color:var(--muted);min-height:44px}
+.toplink:hover{color:var(--ink)}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center;padding:76px 0 64px}
+h1{font:400 clamp(52px,6.6vw,84px)/1.04 Georgia,"Times New Roman",serif;letter-spacing:-3.5px;margin:24px 0}
+h1 em{font-weight:400;color:var(--accent)}
+.lead{max-width:420px;color:var(--muted);font-size:17px;line-height:1.75;margin:0}
+.metadata{display:flex;gap:24px;flex-wrap:wrap;margin-top:34px;font-size:11px;letter-spacing:.04em;color:var(--muted)}
+.metadata span{display:flex;align-items:center;gap:8px}
+.dot{width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.landscape{position:relative;aspect-ratio:1.13;overflow:hidden;border:1px solid #455444;border-radius:180px 180px 12px 12px;background:#20332c}
+.landscape>svg{display:block;width:100%;height:100%}
+.landscape-caption{position:absolute;bottom:23px;left:0;width:100%;text-align:center;color:#d5dcc7;font-size:9px;letter-spacing:.23em;text-transform:uppercase}
+.promises{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);padding:28px 0;gap:24px}
+.promise{display:flex;gap:14px;align-items:center;padding-left:28px;border-left:1px solid var(--line)}
+.promise:first-child{border-left:0;padding-left:0}
+.promise svg{width:23px;height:23px;flex-shrink:0;fill:none;stroke:var(--accent);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.promise strong{display:block;font-size:14px;font-weight:500;line-height:1.6}
+.promise small{display:block;color:var(--muted);font-size:12px}
+.document{display:grid;grid-template-columns:220px minmax(0,1fr);gap:76px;padding:72px 0 88px}
+aside nav{position:sticky;top:36px}
+.navtitle{margin:0 0 20px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.contents{list-style:none;margin:0;padding:0}
+.contents a{display:flex;gap:14px;align-items:center;padding:7px 0;min-height:40px;color:var(--muted);text-decoration:none;font-size:12px}
+.contents a:hover{color:var(--accent)}
+.contents span{font-size:10px;color:var(--accent);font-variant-numeric:tabular-nums}
+.aside-note{max-width:175px;border-top:1px solid var(--line);margin-top:28px;padding-top:20px;font:italic 19px/1.5 Georgia,serif;color:var(--accent)}
+.intro{font-size:17px;line-height:1.85;color:var(--muted);margin:0 0 36px}
+.intro strong{font-weight:500;color:var(--ink)}
+.package{font-size:11px;color:var(--muted);overflow-wrap:anywhere;letter-spacing:.02em}
+section{border-top:1px solid var(--line);padding:30px 0 32px;scroll-margin-top:24px}
+.section-label{display:block;color:var(--accent);font-size:10px;letter-spacing:.12em;margin-bottom:8px;font-variant-numeric:tabular-nums}
+h2{font:400 28px/1.25 Georgia,serif;letter-spacing:-.5px;margin:0 0 14px}
+section p{color:var(--muted);margin:0;line-height:1.85;font-size:15px}
+section:target h2{color:var(--accent)}
+.contact{background:var(--panel);padding:28px 30px;border:1px solid var(--line);border-radius:6px;margin-top:12px}
+.contact h2{font-size:30px}
+.contact p{margin-bottom:20px}
+.contact a{display:inline-flex;align-items:center;justify-content:space-between;gap:24px;padding:10px 0;color:var(--accent);font-size:15px;text-decoration:none;border-bottom:1px solid #637356;max-width:100%;overflow-wrap:anywhere}
+.contact a:hover{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:28px 0 36px;display:flex;justify-content:space-between;gap:24px;color:var(--muted);font-size:11px}
+footer a{text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+footer a:hover{color:var(--accent)}
+@media(min-width:1250px){.hero{gap:100px}.landscape{max-width:410px;justify-self:end;width:100%}}
+@media(max-width:800px){.wrap{width:calc(100% - 48px)}.hero{gap:32px;padding:52px 0 44px}h1{font-size:62px;letter-spacing:-2.8px}.lead{font-size:15px}.metadata{gap:12px}.document{grid-template-columns:170px minmax(0,1fr);gap:36px}.promise{padding-left:18px;gap:10px}.promises{gap:12px}.promise small{font-size:11px}}
+@media(max-width:600px){.wrap{width:calc(100% - 40px)}.topbar{padding:19px 0}.brand{font-size:20px}.toplink{font-size:11px;gap:7px}.hero{grid-template-columns:1fr;gap:32px;padding:42px 0 32px}h1{font-size:64px;letter-spacing:-3px;margin:20px 0}.lead{max-width:340px}.metadata{margin-top:24px;gap:20px}.landscape{aspect-ratio:1.65;border-radius:150px 150px 8px 8px;width:100%;max-width:360px;justify-self:center}.landscape-caption{bottom:16px}.promises{grid-template-columns:1fr;gap:17px;padding:24px 0}.promise,.promise:first-child{border:0;padding-left:0;gap:15px}.promise strong{font-size:14px}.promise small{font-size:12px}.document{grid-template-columns:1fr;padding:36px 0 48px;gap:32px}aside nav{position:static}.contents{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}.contents a{min-height:44px;font-size:11px;gap:9px}.navtitle{margin-bottom:12px}.aside-note{display:none}.intro{font-size:16px;margin-bottom:26px}section{padding:26px 0}h2{font-size:26px}section p{font-size:15px}.contact{padding:24px 20px}.contact a{font-size:14px;gap:14px}footer{flex-wrap:wrap;gap:8px;padding:24px 0}.footer-right{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{html{color-scheme:light}body{background:white;color:#17221a}.wrap{width:100%}.hero{display:block;padding:24px 0}h1{font-size:46px}.landscape,aside,.promises,.skip,.toplink{display:none}.document{display:block;padding:24px 0}.lead,.intro,section p,.metadata,footer,.package{color:#33443a}.eyebrow,h1 em,.section-label{color:#354c33}.contact{background:white}.contact a{color:#17221a}section{break-inside:avoid}footer{color:#33443a}}
+</style>
 </head>
-<body>
-<h1>NeoScapes Privacy Policy</h1>
-<p>Last updated: December 25, 2026</p>
-<p>This policy covers the NeoScapes live wallpaper app for Android (com.philenterprise.neoscapes), made by Philson Varghese.</p>
-<h2>What we collect</h2>
-<p>Nothing. NeoScapes does not collect or share any personal or device data. It has no internet permission, no accounts, no ads, no analytics and no crash reporting.</p>
-<h2>What stays on your phone</h2>
-<p>Your wallpaper settings are stored on your phone. If you use Android's own backup, Google may include these settings in your personal backup, under Google's terms. We cannot see it.</p>
-<h2>Sensors and device state</h2>
-<p>While "Move with tilt" is on, the app reads your phone's motion sensors to move the picture. You can turn it off in the app. It also checks the battery saver and the phone's temperature so it can pause. These readings are used at that moment and are not stored or sent.</p>
-<h2>Links</h2>
-<p>The app has a link to NeoLauncher on Google Play. It opens in another app, which has its own privacy policy.</p>
-<h2>Deleting your data</h2>
-<p>Clear the app's storage in Android settings or uninstall it to delete the settings on your phone.</p>
-<h2>Children</h2>
-<p>NeoScapes does not collect information from anyone, including children.</p>
-<h2>Changes</h2>
-<p>If this policy changes, the new version will be published on this page with a new date.</p>
-<h2>Contact</h2>
-<p>Philson Varghese, <a href="mailto:philzon13@gmail.com">philzon13@gmail.com</a></p>
+<body id="top">
+<a class="skip" href="#policy">Skip to privacy policy</a>
+<div class="wrap">
+<header class="topbar">
+<a class="brand" href="#top" aria-label="NeoScapes, back to top">
+<svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect x=".75" y=".75" width="34.5" height="34.5" rx="10" stroke="currentColor" stroke-opacity=".4"/><path d="m6 24 8-12 8 12M17 24l6-9 7 9" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="25" cy="10" r="2" fill="currentColor"/></svg>
+NeoScapes</a>
+<a class="toplink" href="../">All privacy policies <span aria-hidden="true">↗</span></a>
+</header>
+<main>
+<div class="hero">
+<div>
+<div class="eyebrow">NeoScapes · Privacy policy</div>
+<h1>Privacy,<br><em>by nature.</em></h1>
+<p class="lead">A little escape for your screen.<br>A private space for you.</p>
+<div class="metadata"><span><i class="dot" aria-hidden="true"></i> Updated December 25, 2026</span><span>Android app</span></div>
+</div>
+<div class="landscape" aria-hidden="true">
+<svg viewBox="0 0 440 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#34483a"/><stop offset="1" stop-color="#1d3029"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop stop-color="#3d5643"/><stop offset="1" stop-color="#142820"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h440v390H0z"/>
+<g fill="none" stroke="#b8c598" stroke-opacity=".12"><circle cx="294" cy="112" r="68"/><circle cx="294" cy="112" r="96"/><circle cx="294" cy="112" r="124"/></g>
+<circle cx="294" cy="112" r="30" fill="#d2d1a4"/>
+<path d="m-40 268 110-112 46 42 61-76 122 143 62-81 116 91v115H-40Z" fill="#62735a"/>
+<path d="m177 122-37 105 41-30 43 24Z" fill="#7e8b6b"/>
+<path d="M-20 278 94 217l60 42 98-71 79 75 58-32 71 39v120H-20Z" fill="#354e3c"/>
+<path d="m-20 288 90-42 59 30 85-36 81 38 72-14 93 27v99H-20Z" fill="#243d30"/>
+<path d="M0 293q110-12 220 0t220 0v97H0Z" fill="url(#water)"/>
+<g fill="none" stroke="#d0d4ac" stroke-width=".7" opacity=".3"><path d="M188 309h134M218 319h60M167 331h151M204 345h89"/></g>
+<g fill="#182e24"><path d="m20 310 20-75 19 75h-12l9 21H25l8-21ZM365 298l18-78 20 78h-13l11 25h-34l10-25ZM393 322l17-61 17 61h-11l9 20h-30l9-20Z"/></g>
+<path d="M0 365q100-35 196 25H0ZM440 349q-82-7-140 41h140Z" fill="#13271f"/>
+</svg>
+<span class="landscape-caption">A quieter kind of digital life</span>
+</div>
+</div>
+<div class="promises" aria-label="Privacy at a glance">
+<div class="promise"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 8 9 8 9s8-4 8-9V6Z"/><path d="m8.5 11.5 2.5 2.5 4.5-5"/></svg><div><strong>No data collection</strong><small>Your personal data stays yours.</small></div></div>
+<div class="promise"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4M10 5h4"/></svg><div><strong>Made to work offline</strong><small>No internet permission required.</small></div></div>
+<div class="promise"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v12H4zM8 7V4h8v3M8 11h8M8 15h5"/><path d="m3 3 18 18"/></svg><div><strong>No ads. No tracking.</strong><small>Just you and the scenery.</small></div></div>
+</div>
+<div class="document">
+<aside><nav aria-label="Policy contents"><p class="navtitle">In this policy</p><ol class="contents">
+<li><a href="#collection"><span>01</span> What we collect</a></li>
+<li><a href="#storage"><span>02</span> On your phone</a></li>
+<li><a href="#sensors"><span>03</span> Sensors &amp; device state</a></li>
+<li><a href="#links"><span>04</span> External links</a></li>
+<li><a href="#deletion"><span>05</span> Deleting your data</a></li>
+<li><a href="#children"><span>06</span> Children</a></li>
+<li><a href="#changes"><span>07</span> Policy changes</a></li>
+<li><a href="#contact"><span>08</span> Get in touch</a></li>
+</ol><p class="aside-note">Beautiful on your screen.<br>Quiet about your life.</p></nav></aside>
+<article id="policy" aria-label="NeoScapes privacy policy">
+<p class="intro">This policy covers the <strong>NeoScapes live wallpaper app for Android</strong>, made by Philson Varghese.<br><span class="package">com.philenterprise.neoscapes</span></p>
+<section id="collection"><span class="section-label">01 / COLLECTION</span><h2>What we collect</h2><p>Nothing. NeoScapes does not collect or share any personal or device data. It has no internet permission, no accounts, no ads, no analytics and no crash reporting.</p></section>
+<section id="storage"><span class="section-label">02 / LOCAL STORAGE</span><h2>What stays on your phone</h2><p>Your wallpaper settings are stored on your phone. If you use Android's own backup, Google may include these settings in your personal backup, under Google's terms. We cannot see it.</p></section>
+<section id="sensors"><span class="section-label">03 / DEVICE ACCESS</span><h2>Sensors and device state</h2><p>While "Move with tilt" is on, the app reads your phone's motion sensors to move the picture. You can turn it off in the app. It also checks the battery saver and the phone's temperature so it can pause. These readings are used at that moment and are not stored or sent.</p></section>
+<section id="links"><span class="section-label">04 / EXTERNAL LINKS</span><h2>When you follow a link</h2><p>The app has a link to NeoLauncher on Google Play. It opens in another app, which has its own privacy policy.</p></section>
+<section id="deletion"><span class="section-label">05 / YOUR CONTROL</span><h2>Deleting your data</h2><p>Clear the app's storage in Android settings or uninstall it to delete the settings on your phone.</p></section>
+<section id="children"><span class="section-label">06 / CHILDREN</span><h2>Children's privacy</h2><p>NeoScapes does not collect information from anyone, including children.</p></section>
+<section id="changes"><span class="section-label">07 / UPDATES</span><h2>Changes to this policy</h2><p>If this policy changes, the new version will be published on this page with a new date.</p></section>
+<section id="contact" class="contact"><span class="section-label">08 / CONTACT</span><h2>A question about privacy?</h2><p>Get in touch with Philson Varghese.</p><a href="mailto:philzon13@gmail.com">philzon13@gmail.com <span aria-hidden="true">↗</span></a></section>
+</article>
+</div>
+</main>
+<footer><span>© 2026 NeoScapes · By Philson Varghese</span><span class="footer-right"><a href="#top">Back to the top <span aria-hidden="true">&nbsp;↑</span></a></span></footer>
+</div>
 </body>
 </html>
